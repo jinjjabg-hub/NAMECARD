@@ -3,7 +3,7 @@
 ## ✏️ 비즈홈 셀프 수정 (dica-edit.js)
 
 카드 주인이 자기 비즈홈의 **문구(텍스트)만** 직접 고칠 수 있는 공통 스크립트입니다.
-세 레포(NAMECARD · BNI-PIONEER-cards · bni-giants)의 모든 DiCA 카드가 이 파일 하나를 불러 씁니다.
+네 레포(NAMECARD · BNI-PIONEER-cards · bni-giants · bizhome)의 모든 DiCA 카드가 이 파일 하나를 불러 씁니다.
 
 **카드에 붙이는 법** — `</body>` 바로 위에 한 줄:
 
@@ -35,7 +35,7 @@ Worker 가 4개 언어(en·jp·cn·hi)로 번역해 `카드폴더/news.json` 과
 ```
 curl -X POST https://dica-editor.jinjjabg.workers.dev/admin/premium \
   -H "X-Admin-Key: <ADMIN_KEY>" -H "Content-Type: application/json" \
-  -d '{"repo":"BNI-PIONEER-cards","slug":"송승훈","on":true}'
+  -d '{"repo":"bizhome","slug":"songsh","on":true}'
 ```
 끄려면 `"on":false`. 프리미엄이 아닌 카드에는 버튼이 나타나지 않고, 서버도 거절합니다(403 `not-premium`).
 

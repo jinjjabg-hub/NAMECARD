@@ -26,12 +26,12 @@
  * ───────────────────────────────────────────────────────────── */
 
 const OWNER = "jinjjabg-hub";
-const ALLOWED_REPOS = ["NAMECARD", "BNI-PIONEER-cards", "bni-giants"];
+const ALLOWED_REPOS = ["NAMECARD", "BNI-PIONEER-cards", "bni-giants", "bizhome"];
 const COMMIT_PREFIX = "내 명함 관리";
 const EDIT_SCRIPT_SRC = "https://jinjjabg-hub.github.io/NAMECARD/dica-edit.js";
 const TRANSLATE_MODEL = "claude-haiku-4-5";
 // 배포 확인용 — 브라우저에서 https://dica-editor.jinjjabg.workers.dev/health 를 열면 이 값이 보인다
-const WORKER_VERSION = "2026-10-03 셀프수정 v3 + 소식 올리기 v2 (목록·숨기기·삭제)";
+const WORKER_VERSION = "2026-12-31 셀프수정 v3 + 소식 올리기 v2 + bizhome 레포 허용";
 
 /* ── HTTP 공통 ───────────────────────────────────── */
 function cors(res) {
@@ -212,6 +212,7 @@ const splitLines = (s) => s.split(BR);
 const LANG_NAMES = {
   en: "English", jp: "Japanese", cn: "Chinese (Simplified)", mn: "Mongolian", vi: "Vietnamese",
   ur: "Urdu", si: "Sinhala", th: "Thai", id: "Indonesian", ru: "Russian", hi: "Hindi",
+  es: "Spanish",
 };
 
 // items: [[줄1, 줄2, ...], ...] → 같은 모양의 번역 배열
